@@ -1,0 +1,618 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7A6A64E62EA4A9B400C36FC9 /* TollWidgetApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A6A64D92EA4A9B400C36FC9 /* TollWidgetApp.swift */; };
+		7A6A64E72EA4A9B400C36FC9 /* BalanceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A6A64E02EA4A9B400C36FC9 /* BalanceViewModel.swift */; };
+		7A6A64E82EA4A9B400C36FC9 /* BalanceResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A6A64DC2EA4A9B400C36FC9 /* BalanceResponse.swift */; };
+		7A6A64E92EA4A9B400C36FC9 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A6A64DB2EA4A9B400C36FC9 /* AppSettings.swift */; };
+		7A6A64EA2EA4A9B400C36FC9 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A6A64E32EA4A9B400C36FC9 /* LoadingView.swift */; };
+		7A6A64EB2EA4A9B400C36FC9 /* BalanceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A6A64DE2EA4A9B400C36FC9 /* BalanceService.swift */; };
+		7A6A64EC2EA4A9B400C36FC9 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A6A64E42EA4A9B400C36FC9 /* SettingsView.swift */; };
+		7A6A64ED2EA4A9B400C36FC9 /* BalanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A6A64E22EA4A9B400C36FC9 /* BalanceView.swift */; };
+		7A6A64EE2EA4A9B400C36FC9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A6A64D82EA4A9B400C36FC9 /* ContentView.swift */; };
+		7AD7BE292EA4D28700DADFD9 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7AD7BE282EA4D28700DADFD9 /* WidgetKit.framework */; };
+		7AD7BE2B2EA4D28700DADFD9 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7AD7BE2A2EA4D28700DADFD9 /* SwiftUI.framework */; };
+		7AD7BE3A2EA4D28D00DADFD9 /* TollWidgetExtensionExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 7AD7BE262EA4D28700DADFD9 /* TollWidgetExtensionExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7AD7BE472EA4D6AD00DADFD9 /* SharedBalanceStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AD7BE462EA4D6AD00DADFD9 /* SharedBalanceStore.swift */; };
+		7AD7BE482EA4D6AD00DADFD9 /* SharedBalanceStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AD7BE462EA4D6AD00DADFD9 /* SharedBalanceStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7AD7BE382EA4D28D00DADFD9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7A6A64C22EA4A96E00C36FC9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7AD7BE252EA4D28600DADFD9;
+			remoteInfo = TollWidgetExtensionExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7AD7BE3B2EA4D28D00DADFD9 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				7AD7BE3A2EA4D28D00DADFD9 /* TollWidgetExtensionExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		7A6A64CA2EA4A96E00C36FC9 /* TollWidget.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TollWidget.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A6A64D82EA4A9B400C36FC9 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		7A6A64D92EA4A9B400C36FC9 /* TollWidgetApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TollWidgetApp.swift; sourceTree = "<group>"; };
+		7A6A64DB2EA4A9B400C36FC9 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		7A6A64DC2EA4A9B400C36FC9 /* BalanceResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalanceResponse.swift; sourceTree = "<group>"; };
+		7A6A64DE2EA4A9B400C36FC9 /* BalanceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalanceService.swift; sourceTree = "<group>"; };
+		7A6A64E02EA4A9B400C36FC9 /* BalanceViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalanceViewModel.swift; sourceTree = "<group>"; };
+		7A6A64E22EA4A9B400C36FC9 /* BalanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalanceView.swift; sourceTree = "<group>"; };
+		7A6A64E32EA4A9B400C36FC9 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		7A6A64E42EA4A9B400C36FC9 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		7AD7BE262EA4D28700DADFD9 /* TollWidgetExtensionExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TollWidgetExtensionExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		7AD7BE282EA4D28700DADFD9 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		7AD7BE2A2EA4D28700DADFD9 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		7AD7BE462EA4D6AD00DADFD9 /* SharedBalanceStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedBalanceStore.swift; sourceTree = "<group>"; };
+		7AD7BE4A2EA4D77700DADFD9 /* TollWidgetExtensionExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TollWidgetExtensionExtension.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		7A6A64F02EA4A9F900C36FC9 /* Exceptions for "TollWidget" folder in "TollWidget" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 7A6A64C92EA4A96E00C36FC9 /* TollWidget */;
+		};
+		7AD7BE3F2EA4D28D00DADFD9 /* Exceptions for "TollWidgetExtension" folder in "TollWidgetExtensionExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 7AD7BE252EA4D28600DADFD9 /* TollWidgetExtensionExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		7A6A64CC2EA4A96E00C36FC9 /* TollWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7A6A64F02EA4A9F900C36FC9 /* Exceptions for "TollWidget" folder in "TollWidget" target */,
+			);
+			path = TollWidget;
+			sourceTree = "<group>";
+		};
+		7AD7BE2C2EA4D28700DADFD9 /* TollWidgetExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7AD7BE3F2EA4D28D00DADFD9 /* Exceptions for "TollWidgetExtension" folder in "TollWidgetExtensionExtension" target */,
+			);
+			path = TollWidgetExtension;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7A6A64C72EA4A96E00C36FC9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7AD7BE232EA4D28600DADFD9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7AD7BE2B2EA4D28700DADFD9 /* SwiftUI.framework in Frameworks */,
+				7AD7BE292EA4D28700DADFD9 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7A6A64C12EA4A96E00C36FC9 = {
+			isa = PBXGroup;
+			children = (
+				7AD7BE4A2EA4D77700DADFD9 /* TollWidgetExtensionExtension.entitlements */,
+				7A6A64CC2EA4A96E00C36FC9 /* TollWidget */,
+				7AD7BE2C2EA4D28700DADFD9 /* TollWidgetExtension */,
+				7AD7BE272EA4D28700DADFD9 /* Frameworks */,
+				7A6A64CB2EA4A96E00C36FC9 /* Products */,
+				7A6A64DA2EA4A9B400C36FC9 /* App */,
+				7A6A64DD2EA4A9B400C36FC9 /* Models */,
+				7A6A64DF2EA4A9B400C36FC9 /* Services */,
+				7A6A64E12EA4A9B400C36FC9 /* ViewModels */,
+				7A6A64E52EA4A9B400C36FC9 /* Views */,
+			);
+			sourceTree = "<group>";
+		};
+		7A6A64CB2EA4A96E00C36FC9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7A6A64CA2EA4A96E00C36FC9 /* TollWidget.app */,
+				7AD7BE262EA4D28700DADFD9 /* TollWidgetExtensionExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7A6A64DA2EA4A9B400C36FC9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				7A6A64D82EA4A9B400C36FC9 /* ContentView.swift */,
+				7A6A64D92EA4A9B400C36FC9 /* TollWidgetApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7A6A64DD2EA4A9B400C36FC9 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				7A6A64DB2EA4A9B400C36FC9 /* AppSettings.swift */,
+				7A6A64DC2EA4A9B400C36FC9 /* BalanceResponse.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7A6A64DF2EA4A9B400C36FC9 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				7A6A64DE2EA4A9B400C36FC9 /* BalanceService.swift */,
+				7AD7BE462EA4D6AD00DADFD9 /* SharedBalanceStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		7A6A64E12EA4A9B400C36FC9 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				7A6A64E02EA4A9B400C36FC9 /* BalanceViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		7A6A64E52EA4A9B400C36FC9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7A6A64E22EA4A9B400C36FC9 /* BalanceView.swift */,
+				7A6A64E32EA4A9B400C36FC9 /* LoadingView.swift */,
+				7A6A64E42EA4A9B400C36FC9 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7AD7BE272EA4D28700DADFD9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7AD7BE282EA4D28700DADFD9 /* WidgetKit.framework */,
+				7AD7BE2A2EA4D28700DADFD9 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7A6A64C92EA4A96E00C36FC9 /* TollWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7A6A64D52EA4A97300C36FC9 /* Build configuration list for PBXNativeTarget "TollWidget" */;
+			buildPhases = (
+				7A6A64C62EA4A96E00C36FC9 /* Sources */,
+				7A6A64C72EA4A96E00C36FC9 /* Frameworks */,
+				7A6A64C82EA4A96E00C36FC9 /* Resources */,
+				7AD7BE3B2EA4D28D00DADFD9 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7AD7BE392EA4D28D00DADFD9 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7A6A64CC2EA4A96E00C36FC9 /* TollWidget */,
+			);
+			name = TollWidget;
+			packageProductDependencies = (
+			);
+			productName = TollWidget;
+			productReference = 7A6A64CA2EA4A96E00C36FC9 /* TollWidget.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7AD7BE252EA4D28600DADFD9 /* TollWidgetExtensionExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7AD7BE3E2EA4D28D00DADFD9 /* Build configuration list for PBXNativeTarget "TollWidgetExtensionExtension" */;
+			buildPhases = (
+				7AD7BE222EA4D28600DADFD9 /* Sources */,
+				7AD7BE232EA4D28600DADFD9 /* Frameworks */,
+				7AD7BE242EA4D28600DADFD9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7AD7BE2C2EA4D28700DADFD9 /* TollWidgetExtension */,
+			);
+			name = TollWidgetExtensionExtension;
+			packageProductDependencies = (
+			);
+			productName = TollWidgetExtensionExtension;
+			productReference = 7AD7BE262EA4D28700DADFD9 /* TollWidgetExtensionExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7A6A64C22EA4A96E00C36FC9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					7A6A64C92EA4A96E00C36FC9 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					7AD7BE252EA4D28600DADFD9 = {
+						CreatedOnToolsVersion = 16.4;
+						LastSwiftMigration = 1640;
+					};
+				};
+			};
+			buildConfigurationList = 7A6A64C52EA4A96E00C36FC9 /* Build configuration list for PBXProject "TollWidget" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7A6A64C12EA4A96E00C36FC9;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7A6A64CB2EA4A96E00C36FC9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7A6A64C92EA4A96E00C36FC9 /* TollWidget */,
+				7AD7BE252EA4D28600DADFD9 /* TollWidgetExtensionExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7A6A64C82EA4A96E00C36FC9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7AD7BE242EA4D28600DADFD9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7A6A64C62EA4A96E00C36FC9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A6A64E62EA4A9B400C36FC9 /* TollWidgetApp.swift in Sources */,
+				7A6A64E72EA4A9B400C36FC9 /* BalanceViewModel.swift in Sources */,
+				7A6A64E82EA4A9B400C36FC9 /* BalanceResponse.swift in Sources */,
+				7A6A64E92EA4A9B400C36FC9 /* AppSettings.swift in Sources */,
+				7A6A64EA2EA4A9B400C36FC9 /* LoadingView.swift in Sources */,
+				7AD7BE472EA4D6AD00DADFD9 /* SharedBalanceStore.swift in Sources */,
+				7A6A64EB2EA4A9B400C36FC9 /* BalanceService.swift in Sources */,
+				7A6A64EC2EA4A9B400C36FC9 /* SettingsView.swift in Sources */,
+				7A6A64ED2EA4A9B400C36FC9 /* BalanceView.swift in Sources */,
+				7A6A64EE2EA4A9B400C36FC9 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7AD7BE222EA4D28600DADFD9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7AD7BE482EA4D6AD00DADFD9 /* SharedBalanceStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7AD7BE392EA4D28D00DADFD9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7AD7BE252EA4D28600DADFD9 /* TollWidgetExtensionExtension */;
+			targetProxy = 7AD7BE382EA4D28D00DADFD9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		7A6A64D32EA4A97300C36FC9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = JTARWHCHQV;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7A6A64D42EA4A97300C36FC9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = JTARWHCHQV;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7A6A64D62EA4A97300C36FC9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TollWidget/TollWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JTARWHCHQV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TollWidget/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.danieljohngomez.TollWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7A6A64D72EA4A97300C36FC9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TollWidget/TollWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JTARWHCHQV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TollWidget/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.danieljohngomez.TollWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7AD7BE3C2EA4D28D00DADFD9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = TollWidgetExtensionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JTARWHCHQV;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TollWidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TollWidgetExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.danieljohngomez.TollWidget.TollWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7AD7BE3D2EA4D28D00DADFD9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = TollWidgetExtensionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = JTARWHCHQV;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TollWidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TollWidgetExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.danieljohngomez.TollWidget.TollWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7A6A64C52EA4A96E00C36FC9 /* Build configuration list for PBXProject "TollWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A6A64D32EA4A97300C36FC9 /* Debug */,
+				7A6A64D42EA4A97300C36FC9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7A6A64D52EA4A97300C36FC9 /* Build configuration list for PBXNativeTarget "TollWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A6A64D62EA4A97300C36FC9 /* Debug */,
+				7A6A64D72EA4A97300C36FC9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7AD7BE3E2EA4D28D00DADFD9 /* Build configuration list for PBXNativeTarget "TollWidgetExtensionExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7AD7BE3C2EA4D28D00DADFD9 /* Debug */,
+				7AD7BE3D2EA4D28D00DADFD9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7A6A64C22EA4A96E00C36FC9 /* Project object */;
+}

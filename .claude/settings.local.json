@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude mcp add puppeteer --scope user)",
+      "Bash(claude mcp --help)",
+      "Bash(claude mcp add --transport stdio puppeteer -- npx -y @modelcontextprotocol/server-puppeteer)",
+      "Bash(claude mcp list)",
+      "mcp__puppeteer__puppeteer_navigate",
+      "mcp__puppeteer__puppeteer_screenshot",
+      "mcp__puppeteer__puppeteer_evaluate",
+      "mcp__puppeteer__puppeteer_fill",
+      "mcp__puppeteer__puppeteer_click",
+      "Bash(go mod init toll-widget)",
+      "Bash(go get github.com/chromedp/chromedp)",
+      "Bash(go get github.com/joho/godotenv)",
+      "Bash(go get github.com/gin-gonic/gin)",
+      "Bash(go test ./internal/scraper/... -v)",
+      "Bash(go test ./internal/api/... -v)",
+      "Bash(go build -o toll-widget .)",
+      "Bash(go test ./... -v)",
+      "Bash(./toll-widget)",
+      "Bash(curl -v http://localhost:8080/balance)",
+      "Bash(curl http://localhost:8080/balance)",
+      "Bash(time curl -s http://localhost:8080/balance)",
+      "Read(//Users/xen.daniel/**)",
+      "Bash(tree -L 3 /Users/xen.daniel/toll-widget/TollWidget-iOS/)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
