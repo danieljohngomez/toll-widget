@@ -2,6 +2,11 @@
 
 A cross-platform solution for tracking AutoSweep RFID balance with iOS widgets and CarPlay support.
 
+<p align="center">
+  <img src="screenshots/home-widgets.png" alt="Home Screen Widgets" width="300">
+  <img src="screenshots/app-main.png" alt="Main App" width="300">
+</p>
+
 ## Features
 
 - 🚗 **Go Backend**: Web scraper for AutoSweep RFID portal
